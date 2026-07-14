@@ -407,7 +407,7 @@ function init() {
         e.target.value = '';
     });
     drawerRedirect.addEventListener('click', () => {
-        window.location.href = 'https://exemplo.com/outra-pagina';
+        window.location.href = 'https://devgabrielgarana20.github.io/Login-G3-ia/';
         closeDrawerFn();
     });
     drawerAbout.addEventListener('click', () => {
