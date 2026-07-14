@@ -407,7 +407,7 @@ function init() {
         e.target.value = '';
     });
     drawerRedirect.addEventListener('click', () => {
-        window.location.href = 'https://devgabrielgarana20.github.io/Login-G3-ia/';
+        window.location.href = 'https://devgabrielgarana20.github.io/Guarani-a-g3/';
         closeDrawerFn();
     });
     drawerAbout.addEventListener('click', () => {
